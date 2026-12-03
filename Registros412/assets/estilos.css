@@ -1,0 +1,76 @@
+body {
+    background: #f3f6fb;
+    color: #263247;
+}
+.barra {
+    background: #203b63;
+}
+.hero {
+    background: #e2ecfa;
+    border-radius: 14px;
+}
+.etiqueta {
+    font-size: .78rem;
+    letter-spacing: 1px;
+    color: #355c8a;
+    font-weight: 700;
+}
+.card {
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(29, 53, 87, .06);
+}
+.btn-principal {
+    background: #315f9b;
+    color: #fff;
+}
+.btn-principal:hover {
+    background: #244a7b;
+    color: #fff;
+}
+.table thead {
+    white-space: nowrap;
+}
+.form-control,
+.form-select {
+    border-radius: 8px;
+}
+.acceso {
+    max-width: 34rem;
+}
+.panel-enlace {
+    color: #203b63;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #dbe3ed;
+    transition: background .18s ease, box-shadow .18s ease;
+}
+.panel-enlace:hover,
+.panel-enlace:focus-visible {
+    background: #e8f0fa;
+    color: #152c4d;
+    box-shadow: 0 6px 16px rgba(29, 53, 87, .09);
+}
+.perfil-card {
+    transition: box-shadow .18s ease;
+}
+.perfil-card:hover {
+    box-shadow: 0 8px 20px rgba(29, 53, 87, .10) !important;
+}
+@media print {
+    nav,
+    .d-print-none,
+    main > .mb-3 {
+        display: none !important;
+    }
+    body {
+        background: #fff;
+    }
+    .card {
+        box-shadow: none;
+        border: 0;
+    }
+    main {
+        max-width: 100%;
+    }
+}

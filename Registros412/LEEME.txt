@@ -1,0 +1,38 @@
+SISTEMA ESCOLAR - REGISTROS (PAQUETE CON REPARACION DE ESTRUCTURA)
+
+INSTALACION
+1. Instala XAMPP.
+2. Copia la carpeta Registros dentro de C:\xampp\htdocs.
+3. Inicia Apache y MySQL desde el panel de XAMPP.
+4. Abre http://localhost/Registros/login.php.
+5. Si es una instalacion nueva, el sistema crea la base de datos y las tablas faltantes.
+6. Crea el primer administrador desde la pantalla inicial.
+
+REPARACION AUTOMATICA
+- conexion.php comprueba las tablas usadas por las relaciones de alumnos, profesores,
+  grupos y materias.
+- Convierte a InnoDB las tablas del sistema que existan con otro motor.
+- Normaliza los identificadores relacionados a INT compatible y vuelve a crear las
+  claves foraneas administradas por SAE.
+- No elimina tablas ni vacia registros.
+- Si detecta valores que no puede convertir con seguridad o registros relacionados
+  inexistentes, no borra esos datos: muestra el error concreto en la pantalla de acceso.
+- Se recomienda exportar una copia de seguridad de sae_escolar antes de actualizar
+  un sistema que ya tenga informacion.
+
+CONFIGURACION
+Por defecto se usa:
+- Servidor: localhost
+- Usuario: root
+- Contrasena: vacia
+- Base de datos: sae_escolar
+
+Si MySQL usa otra configuracion, ajusta las variables de entorno SAE_DB_HOST,
+SAE_DB_USER, SAE_DB_PASS y SAE_DB_NAME.
+
+IMPORTANTE
+- GitHub Pages no ejecuta PHP ni MySQL.
+- No abras index.php con doble clic. Usa http://localhost/Registros/login.php.
+- Si el profesor tiene MySQL apagado, credenciales incorrectas o el usuario carece
+  de permisos ALTER/CREATE, ninguna reparacion automatica podra completar el trabajo.
+- La reparacion automatica no sustituye una copia de seguridad.
